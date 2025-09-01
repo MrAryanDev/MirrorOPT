@@ -18,7 +18,7 @@
 برای اجرای مستقیم این اسکریپت کافیست دستور زیر را وارد کنید:  
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/MrAryanDev/MirrorOPT/main/optimizer.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/MrAryanDev/MirrorOPT/refs/heads/master/optimizer.sh)
 ```
 
 ---
